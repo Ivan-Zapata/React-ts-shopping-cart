@@ -10,7 +10,7 @@ export const useCart = () => {
       return localStorageCart ? JSON.parse(localStorageCart) : []
     }
 
-    const [data, setData] = useState(BD)
+    const [data] = useState(BD)
     const [cart, setCart] =useState(iniciarCart)
 
     const MIN_ITEMS = 1
